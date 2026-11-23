@@ -147,7 +147,7 @@ const Navamindradhiraj_University_2026 = () => {
 
         <div className={Styles.impact_left_data_box}>
           <p className={Styles.student_testimonials_title}>
-            {t("common.impact.crossCulturalExchange")}
+            {uni.crossCulturalTitle || t("common.impact.crossCulturalExchange")}
           </p>
           <span className={Styles.text_data_content_1}>
             <p>{uni.crossCultural}</p>
